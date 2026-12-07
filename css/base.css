@@ -1,0 +1,7 @@
+﻿:root{--bg:#16302b;--panel:#0e211d;--accent:#e8b84a;--text:#eee}
+*{box-sizing:border-box}
+body{font-family:system-ui,sans-serif;background:var(--bg);color:var(--text);margin:0}
+#app{max-width:900px;margin:0 auto;padding:1.5rem 1rem}
+input,button,select{padding:.5rem .9rem;margin:.2rem;border-radius:6px;border:0;font-size:1rem}
+button{background:var(--accent);cursor:pointer}
+a.back{color:var(--accent)}

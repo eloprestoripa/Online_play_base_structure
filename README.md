@@ -1,2 +1,3 @@
-# Online_play_base_structure
-A project with the base foundations to run an online match of any game
+﻿# Juego de cartas online
+
+Base para partidas online (P2P, GitHub Pages). Documentación: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)
