@@ -43,7 +43,8 @@ export class Network {
     if (this.isHost) this.conns.forEach(c => c.send(m));
     else this.hostConn?.send(m);
   }
-  close() { this.peer?.destroy(); this.conns.clear(); }
+  close() { this.handlers = {}; const p = this.peer; this.peer = null; this.conns.clear(); this.hostConn = null; try { p?.destroy(); } catch (e) { console.warn(e); } }
   sendTo(id, type, data) { this.conns.get(id)?.send({ type, data }); }
 }
+
 

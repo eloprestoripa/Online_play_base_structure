@@ -6,8 +6,9 @@ export class Router {
   render() {
     const [path, qs] = (location.hash.slice(1) || "/").split("?");
     const mount = this.routes[path] || this.routes["/"];
-    this.unmount?.();
+    try { this.unmount?.(); } catch (e) { console.error("unmount falló", e); }
     this.container.innerHTML = "";
     this.unmount = mount(this.container, Object.fromEntries(new URLSearchParams(qs))) || null;
   }
 }
+
